@@ -15,7 +15,6 @@ This docs is built using Hugo with the Docsy theme, hosted through Netlify.
 ## Local Environment Setup
 
 1. Ensure pre-requisites are installed
-
 2. Clone this repository
 
     ```shell
